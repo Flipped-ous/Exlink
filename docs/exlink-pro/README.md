@@ -76,3 +76,6 @@ ChatGPT 负责需求、架构、任务书与审查；Codex 负责代码实现、
 
 ## Studio 当前前置任务
 [S6-A00 工程治理与核心架构重构（Codex任务书）](tasks/S6-A00-studio-foundation-refactor.md)。优先于Studio新业务开发，待实际实现与验收。
+
+## 并行开发环境准备
+[DEV-ENV-01 环境准备任务书与阶段验收](tasks/DEV-ENV-01-codex-environment-preparation.md)：2026-11-30用户确认阶段验收通过；LVGL最小PC探针已具备运行证据，Android构建/Studio退出等遗留按对应任务跟踪。S1 R2待独立复审，S2正式实施及A00整改尚未启动。
