@@ -1,6 +1,6 @@
 # EXLINK PRO 2.0｜整机开发管理入口
 
-状态：S0-06阶段性技术验收通过，首阶段ESP32依赖及开发分区已确认；S1无样机实施已授权、尚未交付，S0硬件/授权/OTA实测风险仍开放。S4详细UI暂缓，设计线优先S5。
+状态（2026-12-04）：S0-06及DEV-ENV-01阶段验收通过；S1 R2待独立复审，DEV-ENV-02集中准备任务已确认，实际交付待取得。S3/S5设计方向确认，S4 A01–A11初稿确认，详细UI随开发迭代；下一设计线Studio UI。正式业务授权、硬件/许可/OTA实测风险仍开放。
 
 ## 模块分支
 
@@ -79,3 +79,6 @@ ChatGPT 负责需求、架构、任务书与审查；Codex 负责代码实现、
 
 ## 并行开发环境准备
 [DEV-ENV-01 环境准备任务书与阶段验收](tasks/DEV-ENV-01-codex-environment-preparation.md)：2026-11-30用户确认阶段验收通过；LVGL最小PC探针已具备运行证据，Android构建/Studio退出等遗留按对应任务跟踪。S1 R2待独立复审，S2正式实施及A00整改尚未启动。
+
+## 当前并行任务及设计入口
+[DEV-ENV-02 集中开发与全套烧录环境任务书](tasks/DEV-ENV-02-parallel-development-and-flashing.md)：用户确认A/B/C/D范围，待转交及实际交付。设备端[S4 UI初稿](firmware-ui.md) A01–A11已确认，详细UI开发时迭代；下一设计线Studio UI。
